@@ -2,9 +2,9 @@ import { useEffect, useState } from "react";
 
 import "./App.css";
 import { Route, Routes, Navigate } from "react-router";
-import Homepage from "./pages/Homepage";
-import Login from "./pages/Login";
-import Register from "./pages/Register";
+import Homepage from "./Pages/Homepage";
+import Login from "./Pages/Login";
+import Register from "./Pages/Register";
 import NavBar from "./components/NavBar";
 
 // bring in our environment variable 
