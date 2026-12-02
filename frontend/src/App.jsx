@@ -8,7 +8,7 @@ import Register from "./pages/Register";
 import NavBar from "./components/NavBar";
 
 // bring in our environment variable 
-export const BASE_URL = import.meta.env.VITE_BASE_URL
+// export const BASE_URL = import.meta.env.VITE_API_URL
 
 // export const BASE_URL = import.meta.env.VITE_BASE_URL
 function App() {
